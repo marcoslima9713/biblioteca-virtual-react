@@ -1,0 +1,49 @@
+.livros {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.livros-container h2 {
+  color: #2c3e50;
+  font-size: 32px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.livros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.livro-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.livro-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.livro-card h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.autor {
+  color: #555;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.ano {
+  color: #888;
+  font-size: 13px;
+}
+
